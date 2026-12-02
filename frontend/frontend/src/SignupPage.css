@@ -1,0 +1,222 @@
+.signup-page {
+  width: min(1120px, calc(100% - 48px));
+  min-height: 700px;
+  margin: 40px auto;
+  overflow: hidden;
+  border: 1px solid rgba(164, 196, 255, .08);
+  border-radius: 24px;
+  background:
+    radial-gradient(circle at 15% 70%, rgba(40, 137, 161, .14), transparent 28%),
+    radial-gradient(circle at 82% 18%, rgba(33, 70, 170, .18), transparent 25%),
+    linear-gradient(145deg, #0a0b17 0%, #10172a 58%, #17213d 100%);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, .55);
+}
+
+.signup-header {
+  height: 88px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 44px;
+}
+
+.signup-brand,
+.back-button {
+  border: 0;
+  color: white;
+  background: transparent;
+  cursor: pointer;
+}
+
+.signup-brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 0;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.back-button {
+  padding: 10px 14px;
+  border: 1px solid rgba(255, 255, 255, .09);
+  border-radius: 9px;
+  color: #cfd3df;
+  font-size: 12px;
+}
+
+.signup-card {
+  width: min(720px, calc(100% - 48px));
+  min-height: 510px;
+  margin: 18px auto 50px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 48px;
+  padding: 48px;
+  border: 1px solid rgba(255, 255, 255, .08);
+  border-radius: 20px;
+  background: rgba(8, 11, 28, .72);
+  box-shadow: 0 30px 70px rgba(0, 0, 0, .28);
+}
+
+.signup-copy .eyebrow {
+  color: #55cbb5;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+
+.signup-copy h1 {
+  margin: 12px 0 16px;
+  font-size: 40px;
+  line-height: 1.05;
+  letter-spacing: -2px;
+}
+
+.signup-copy p {
+  max-width: 270px;
+  color: #adb3c4;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.signup-page-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.signup-page-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  color: #d5d8e5;
+  font-size: 12px;
+}
+
+.signup-page-form input[type="text"],
+.signup-page-form input[type="email"],
+.signup-page-form input[type="password"] {
+  width: 100%;
+  height: 44px;
+  border: 1px solid rgba(255, 255, 255, .09);
+  border-radius: 9px;
+  outline: none;
+  padding: 0 12px;
+  color: white;
+  background: rgba(3, 6, 18, .55);
+  font-size: 12px;
+}
+
+.signup-page-form input:focus {
+  border-color: #48aa9d;
+  box-shadow: 0 0 0 3px rgba(72, 170, 157, .1);
+}
+
+.signup-page-form input::placeholder {
+  color: #777d90;
+}
+
+.terms-row {
+  flex-direction: row !important;
+  align-items: flex-start;
+  color: #9da3b4 !important;
+  line-height: 1.4;
+}
+
+.terms-row input {
+  accent-color: #3caa9c;
+  margin-top: 2px;
+}
+
+.create-account,
+.signup-success button {
+  height: 44px;
+  border: 0;
+  border-radius: 9px;
+  color: white;
+  background: #319b91;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.create-account:disabled {
+  cursor: wait;
+  opacity: .7;
+}
+
+.signup-error {
+  margin: -4px 0 0;
+  color: #ff9c9c;
+  font-size: 12px;
+}
+
+.login-link {
+  margin: 0;
+  text-align: center;
+  color: #969dad;
+  font-size: 12px;
+}
+
+.login-link a {
+  color: #66cbbd;
+}
+
+.signup-success {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.success-icon {
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: #091512;
+  background: #58cbb5;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.signup-success h2 {
+  margin: 18px 0 6px;
+  font-size: 24px;
+}
+
+.signup-success p {
+  margin: 0 0 22px;
+  color: #adb3c4;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.signup-success button {
+  width: 100%;
+}
+
+@media (max-width: 760px) {
+  .signup-page {
+    width: calc(100% - 24px);
+    margin: 12px auto;
+  }
+
+  .signup-header {
+    height: 74px;
+    padding: 0 20px;
+  }
+
+  .signup-card {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 34px 24px;
+  }
+
+  .signup-copy h1 {
+    font-size: 36px;
+  }
+}
